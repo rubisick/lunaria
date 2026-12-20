@@ -21,15 +21,20 @@ Works on Windows 10 and 11. Nothing needs to be installed.
 
 ## 1. Get the files onto the computer
 
-The computer has no internet, so use one of these:
+Download **wifi-doctor.zip**, which has everything in one file:
+https://raw.githubusercontent.com/rubisick/lunaria/claude/modest-albattani-0rbwr8/wifi-doctor/wifi-doctor.zip
+
+The computer has no internet, so download it one of these ways:
 
 - **Phone hotspot**: turn on your phone's hotspot (or USB tethering), connect the
-  computer to it, and download `wifi-doctor.bat` and `wifi-doctor.ps1` (open each
-  file on GitHub and click the download button). Put both in the same folder.
-- **USB**: download the two files on another device and copy them over with a USB
-  stick or the phone's USB cable.
+  computer to it, and download the zip on the computer.
+- **USB**: download the zip on another device and copy it over with a USB stick
+  or the phone's USB cable.
 
 If your browser warns that the file "can harm your computer", choose **Keep**.
+Then right-click the zip file, choose **Extract All**, and open the folder that
+appears. (The two files `wifi-doctor.bat` and `wifi-doctor.ps1` can also be
+downloaded one by one; just keep them in the same folder.)
 
 **Then connect the computer back to the Wi-Fi that doesn't work.** The tool tests
 whatever network the computer is on right now.

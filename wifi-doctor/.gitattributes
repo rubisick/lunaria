@@ -1,3 +1,4 @@
 # Keep Windows line endings (CRLF) byte for byte, also in GitHub downloads.
 *.bat -text
 *.ps1 -text
+*.zip binary
